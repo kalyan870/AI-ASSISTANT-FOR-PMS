@@ -1,5 +1,7 @@
 # Pulse PMS — AI Property Management System
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FAI-ASSISTANT-FOR-PMS-181717?style=flat-square&logo=github)](https://github.com/kalyan870/AI-ASSISTANT-FOR-PMS) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/AI-ASSISTANT-FOR-PMS) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://kalyan870.github.io/AI-ASSISTANT-FOR-PMS/)
+
 Pulse PMS is an AI-powered property management platform for organizing tenants, leases, rent payments, occupancy, and property operations in one intelligent workspace.
 
 
