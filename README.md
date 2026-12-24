@@ -8,6 +8,12 @@
 
 ![Live Pulse PMS concept preview showing maintenance, leasing, and resident-request workflows with sample data](docs/screenshots/property-ops-concept-preview.png)
 
+## Live preview
+
+![Live screenshot of Pulse PMS | Property Operations Concept](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://kalyan870.github.io/AI-ASSISTANT-FOR-PMS/)
+
 ## What the preview shows
 
 - A sample request flow that demonstrates how a property-operations task could be presented.
