@@ -8,6 +8,16 @@
 
 ![Live Pulse PMS concept preview showing maintenance, leasing, and resident-request workflows with sample data](docs/screenshots/property-ops-concept-preview.png)
 
+## Preview locally
+
+This repository is a dependency-free static HTML concept. From the repository root, start Python's built-in web server:
+
+```bash
+python -m http.server 8000
+```
+
+Open <http://localhost:8000/>. The screenshots and architecture notes show the concept scope; planned flows are not connected backend features.
+
 ## Live preview
 
 ![Live screenshot of Pulse PMS | Property Operations Concept](docs/screenshots/live-preview.png)
