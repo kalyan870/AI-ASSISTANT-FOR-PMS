@@ -8,7 +8,7 @@
 <!-- live-demo:end -->
 
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FAI--ASSISTANT--FOR--PMS-181717?style=flat-square&logo=github)](https://github.com/kalyan870/AI-ASSISTANT-FOR-PMS) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/AI-ASSISTANT-FOR-PMS) [![Live concept preview](https://img.shields.io/badge/Live-Concept%20Preview-2ea44f?style=flat-square)](https://kalyan870.github.io/AI-ASSISTANT-FOR-PMS/)
+[![GitHub repository](https://img.shields.io/static/v1?label=GitHub&message=kalyan870%2FAI--ASSISTANT--FOR--PMS&color=181717&style=flat-square&logo=github)](https://github.com/kalyan870/AI-ASSISTANT-FOR-PMS) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/AI-ASSISTANT-FOR-PMS) [![Live concept preview](https://img.shields.io/badge/Live-Concept%20Preview-2ea44f?style=flat-square)](https://kalyan870.github.io/AI-ASSISTANT-FOR-PMS/)
 
 **A static product preview for organizing maintenance intake, leasing workflows, and resident requests in one property-operations workspace.** It uses sample data and is not connected to a property platform or backend.
 
